@@ -1,0 +1,43 @@
+{
+ "version": "1.90.227",
+ "date": "2026-12-20",
+ "update": "SDM-Update-1.90.227.exe",
+ "sums": "SHA256SUMS-PUBLIC-1.90.227.txt",
+ "notes": [
+  {
+   "version": "1.90.227",
+   "lines": [
+    "Setup's licence agreement: Smart Download Manager's own terms first (free to use, as is, no warranty), then every program that comes with it (yt-dlp, Deno, FFmpeg, the torrent engine, gallery-dl when ticked) with each licence in full.",
+    "FFmpeg's source code is on the same download page as the Setup, next to it.",
+    "Help's licence line updated the same way."
+   ]
+  },
+  {
+   "version": "1.90.226",
+   "lines": [
+    "Preview button at the right end of the toolbar: opens a pane beside the list with the chosen download's picture and details, and whether its file is still there.",
+    "Delete Missing (toolbar and right-click): removes from the list the finished downloads whose files are gone. No file is deleted.",
+    "Filter buttons on the column titles: click a column's funnel and type to show only the rows that contain it.",
+    "Counts in Categories (All Downloads, Unfinished, Finished, Torrents); View › Show counts in Categories turns them off.",
+    "Right-click: Test archive, Remove with files (Shift+Del), Send to › For a device… (a QR code for your phone on the same Wi-Fi) and Export unfinished download….",
+    "Download complete: Snooze (off by default; Options › Downloads).",
+    "Tray messages for low disk space and VPN problems (on), finished and failed downloads (off).",
+    "A hidden column comes back where it was. SDM uses less memory and CPU with long lists.",
+    "Update messages show the version in brackets.",
+    "Torrents: All Downloads, Unfinished and Finished show torrents too, each with a Torrents folder; Torrents is also its own folder (All first). The Source column comes first when torrent support is turned on.",
+    "Torrents: Add Torrent opens the box for a .torrent file; Add magnet link… starts at once with a copied link; the Add torrent window opens at once and waits inside it.",
+    "Torrents: SDM asks once to let other computers connect (Windows Firewall); Torrent options › Connection can allow or remove it, and uninstalling removes it.",
+    "Torrents: when a torrent finishes SDM can ask \"Keep sharing it?\"; while sharing it uses at most half of your upload speed and pauses on mobile data and hotspots (Torrent options › Seeding).",
+    "Torrent download window: file icons, Name / Size / Done / Priority, an Encrypted column in Peers, and \"N connected, M known\" peers. One right-click menu with a Torrent submenu.",
+    "Fixed: the category folders did nothing in the main window; Add Torrent did nothing; the torrent menus under Tasks; a Save to folder that isn't there is now made only after asking."
+   ]
+  },
+  {
+   "version": "1.90.225",
+   "lines": [
+    "Options › General (page 2): the note under Windows: now changes with what you pick there.",
+    "Fixed: Options › Connection's VPN line now shows what SDM found (it kept its first words)."
+   ]
+  }
+ ]
+}
