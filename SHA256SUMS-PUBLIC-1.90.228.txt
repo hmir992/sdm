@@ -1,0 +1,4 @@
+907b77c5e60499be63ced28fd694ab4aa81d04c35f533e271bc21fce4a2d2212  SDM-Setup-1.90.228.exe
+124d88c528a3123f5b042c853fee8d1670d4acd8aa4a3ac3e893018525093ed2  SDM-Update-1.90.228.exe
+cb6d0c40d0b079b06bfc108be08fa40a5dd1ad31aa719e9e438673dbbfd4aadf  SDM-Firefox-1.90.228.xpi
+4dc28aa046eefbd2ee7dc1a0cbbac653b570a861558d6d7da961b5bdd1892636  SDM-FFmpeg-Source-afead44165.tar.xz
